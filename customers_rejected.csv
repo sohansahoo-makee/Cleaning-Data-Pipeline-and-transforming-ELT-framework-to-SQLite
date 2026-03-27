@@ -1,0 +1,8 @@
+customer_id,name,email,age,country,purchase_amount,signup_date,rejection_reason
+3,Carol White,carol@email.com,,Canada,320.75,2023-01-30,Missing age
+4,David Brown,david@email.com,45.0,Usa,,2023-03-10,Missing purchase_amount
+6,Eve Davis,eve@email.com,17.0,Usa,90.0,2023-04-05,Invalid age (17.0)
+7,,frank@email.com,52.0,Germany,410.0,2023-03-22,Missing name
+8,Grace Lee,not-a-valid-email,29.0,Japan,199.99,2023-05-01,Invalid email
+9,Henry Wilson,henry@email.com,200.0,Usa,150.0,2023-06-15,Invalid age (200.0)
+11,Jack Taylor,jack@email.com,41.0,Usa,-50.0,2023-08-10,Negative purchase_amount (-50.0)

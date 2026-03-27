@@ -1,0 +1,13 @@
+customer_id,name,email,age,country,purchase_amount,signup_date
+1,Alice Johnson,alice@email.com,28,USA,250.50,2023-01-15
+2,bob smith,BOB@EMAIL.COM,35,uk,180.00,2023-02-20
+3,Carol White,carol@email.com,,Canada,320.75,2023-01-30
+4,David Brown,david@email.com,45,USA,,2023-03-10
+5,alice johnson,alice@email.com,28,USA,250.50,2023-01-15
+6,Eve Davis,eve@email.com,17,USA,90.00,2023-04-05
+7,,frank@email.com,52,Germany,410.00,2023-03-22
+8,Grace Lee,not-a-valid-email,29,Japan,199.99,2023-05-01
+9,Henry Wilson,henry@email.com,200,USA,150.00,2023-06-15
+10,Isla Moore,isla@email.com,33,Australia,275.00,2023-07-20
+11,Jack Taylor,jack@email.com,41,USA,-50.00,2023-08-10
+12,Karen Adams,karen@email.com,38,Canada,310.00,2023-09-05

@@ -1,0 +1,6 @@
+customer_id,name,email,age,country,purchase_amount,signup_date
+1,Alice Johnson,alice@email.com,28.0,Usa,250.5,2023-01-15
+2,Bob Smith,bob@email.com,35.0,Uk,180.0,2023-02-20
+5,Alice Johnson,alice@email.com,28.0,Usa,250.5,2023-01-15
+10,Isla Moore,isla@email.com,33.0,Australia,275.0,2023-07-20
+12,Karen Adams,karen@email.com,38.0,Canada,310.0,2023-09-05
